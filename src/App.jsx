@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 
 export default function App() {
   const [data, setData] = useState(null);
@@ -106,6 +107,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-slate-950 text-slate-200 p-4 md:p-8 font-sans">
+      <Analytics />
       <div className="max-w-5xl mx-auto space-y-8">
         
         {/* TOPBAR */}
